@@ -1,0 +1,11 @@
+aiogram>=3.4,<4.0
+aiogram3-calendar==0.1.2
+SQLAlchemy>=2.0,<3.0
+aiosqlite>=0.19
+gspread>=6.0.0
+google-auth>=2.0.0
+matplotlib>=3.8
+python-dotenv>=1.0.0
+pydantic>=2.7
+openpyxl>=3.1
+pytest>=8.2

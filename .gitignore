@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+
+# Virtualenv
+.venv/
+venv/
+ENV/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+bot.log
+
+# SQLite DB
+*.sqlite3
+*.db
+
+# Env/config secrets
+.env
+service_account.json
+
+# Tools
+.pytest_cache/
+.mypy_cache/
+.cache/
+
+# Node (just in case)
+node_modules/
